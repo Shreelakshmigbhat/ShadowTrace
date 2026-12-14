@@ -57,11 +57,11 @@ Change or remove these accounts before any real use.
 ## Folder structure
 ```
 app/
-  (core)/            login, dashboard, investigations, assets, admin/users      (Member B)
-  (evidence)/        evidence list/detail/new/verify/stats, audit               (Member A)
-  api/               auth, users, investigations, assets, dashboard             (B)
-                     evidence, transfers, audit                                 (A)
-components/          core/ (B) and evidence/ (A) UI pieces
+  (core)/            login, dashboard, investigations, assets, admin/users     
+  (evidence)/        evidence list/detail/new/verify/stats, audit               
+  api/               auth, users, investigations, assets, dashboard          
+                     evidence, transfers, audit                              
+components/          core/  and evidence/  UI pieces
 lib/                 db.ts, mongo.ts, auth.ts + session/rate-limit helpers, *-service.ts read layers
 middleware.ts        JWT check for pages and APIs
 db/sql/              00_core, 01_evidence, 02_links, 10_core_advanced, 11_evidence_advanced,
@@ -86,4 +86,4 @@ docs/                project report, module docs, test cases, checklist, demo sc
 | Member | Student ID | Module |
 |---|---|---|
 | Shreelakshmi G Bhat | PES2UG24CS478 | Evidence and chain-of-custody module: evidence tables, custody procedure, audit and tamper triggers, evidence artifacts in MongoDB, evidence pages and APIs |
-| Aniyath Amrita Pradeep | PES2UG24CS919 | Authentication, investigations and dashboard module: users and roles, login and RBAC, investigations, assets, case notes in MongoDB, dashboard |
+
